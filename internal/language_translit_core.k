@@ -1,4 +1,4 @@
-namespace core;
+namespace language_translit_core;
 
 import std;
 

@@ -1,7 +1,7 @@
 namespace language_translit;
 
 import std;
-import .internal.core;
+import .internal.language_translit_core;
 
 struct TranslitResult {
     ok:              bool = false,
@@ -25,10 +25,10 @@ fn convert_script(text: const u8[:], dir: i64) -> TranslitResult {
     var unch: i64 = 0;
     var i:    i64 = 0;
     while i < text.len {
-        if dir == 0 && (core::match3(text, i, "国") || core::match3(text, i, "学") || core::match3(text, i, "语")) {
+        if dir == 0 && (language_translit_core::match3(text, i, "国") || language_translit_core::match3(text, i, "学") || language_translit_core::match3(text, i, "语")) {
             conv += 1;
             i += 3;
-        } else if dir == 1 && (core::match3(text, i, "國") || core::match3(text, i, "學") || core::match3(text, i, "語")) {
+        } else if dir == 1 && (language_translit_core::match3(text, i, "國") || language_translit_core::match3(text, i, "學") || language_translit_core::match3(text, i, "語")) {
             conv += 1;
             i += 3;
         } else {
