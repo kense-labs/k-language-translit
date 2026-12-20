@@ -1,6 +1,6 @@
 # k-language-translit
 
-K1749 · 简繁转换 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1749 · 简繁转换 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 中文简繁双向字符转换器（s2t / t2s），对映射表中汉字互转并保证非表内字符字节原位不变。
 
@@ -11,7 +11,7 @@ K1749 · 简繁转换 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import language_translit;`：
 
 ```sh
-k add kense-labs/k-language-translit --version "^0.1.0"
+k add kense-labs/k-language-translit --version "^0.1.1"
 k lock
 k audit
 ```
