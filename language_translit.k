@@ -11,13 +11,13 @@ struct TranslitResult {
     out_bytes:       i64  = 0,
 }
 
-fn translit_diagnostic(rc: i64) -> const u8[:] {
+inline fn translit_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "invalid script direction (0=s2t, 1=t2s)";
 }
 
 // dir: 0=Simplified->Traditional, 1=Traditional->Simplified
-fn convert_script(text: const u8[:], dir: i64) -> TranslitResult {
+inline fn convert_script(text: const u8[:], dir: i64) -> TranslitResult {
     if dir != 0 && dir != 1 {
         return TranslitResult { ok: false, rc: 1, .. };
     }
